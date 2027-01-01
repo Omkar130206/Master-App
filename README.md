@@ -58,4 +58,4 @@ Vendor Form Filler can use an AI service if an API key is added. Form page image
 
 ## 📜 License
 
-License information will be added separately.
+All rights reserved. No open-source license has been applied.
